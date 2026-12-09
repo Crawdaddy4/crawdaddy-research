@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://crawdaddy4.github.io/crawdaddy-research/sitemap.xml
